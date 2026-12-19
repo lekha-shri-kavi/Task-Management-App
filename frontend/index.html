@@ -1,0 +1,87 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Task Management App</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <div class="container">
+
+        <header>
+    <h1>Task Management App</h1>
+    <p>Organize your work and manage your tasks easily.</p>
+
+    <p id="welcomeUser"></p>
+
+    <button id="logoutBtn" type="button">Logout</button>
+</header>
+
+        <section class="task-form">
+            <section class="stats-container">
+
+    <div class="stat-card total">
+        <h3>Total Tasks</h3>
+        <p id="totalTasks">0</p>
+    </div>
+
+    <div class="stat-card pending">
+        <h3>Pending Tasks</h3>
+        <p id="pendingTasks">0</p>
+    </div>
+
+    <div class="stat-card completed">
+        <h3>Completed Tasks</h3>
+        <p id="completedTasks">0</p>
+    </div>
+
+</section>
+            <h2>Add New Task</h2>
+
+            <form id="taskForm">
+                <input
+                    type="text"
+                    id="taskInput"
+                    placeholder="Enter your task..."
+                    required
+                >
+
+                <button type="submit">Add Task</button>
+            </form>
+        </section>
+
+        <section class="task-section">
+
+            <div class="task-heading">
+                <h2>My Tasks</h2>
+
+                <select id="filterTasks">
+                    <option value="all">All Tasks</option>
+                    <option value="pending">Pending</option>
+                    <option value="completed">Completed</option>
+                </select>
+            </div>
+            <div class="search-container">
+    <input
+        type="text"
+        id="searchTask"
+        placeholder="🔍 Search your tasks..."
+    >
+</div>
+
+            <div id="taskList">
+                <p>No tasks available. Add your first task!</p>
+            </div>
+
+        </section>
+
+    </div>
+
+    <script src="js/script.js"></script>
+
+</body>
+</html>
