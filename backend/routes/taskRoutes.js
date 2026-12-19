@@ -2,7 +2,7 @@
 const express = require("express");
 const router = express.Router();
 
-const Task = require("../models/Task");
+const Task = require("../models/task");
 const authMiddleware = require("../middleware/authMiddleware");
 
 // GET: Get logged-in user's tasks
