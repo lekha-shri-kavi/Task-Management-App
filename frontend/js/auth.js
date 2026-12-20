@@ -1,5 +1,5 @@
 
-const AUTH_URL = "http://localhost:5000/api/auth";
+const AUTH_URL = "https://task-management-app-237e.onrender.com/api/auth";
 
 // REGISTER
 const registerForm = document.getElementById("registerForm");
@@ -81,3 +81,4 @@ if (loginForm) {
         }
     });
 }
+

@@ -1,6 +1,5 @@
 
-const API_URL = "http://localhost:5000/api/tasks";
-
+const API_URL = "https://task-management-app-237e.onrender.com/api/tasks";
 // USER AUTHENTICATION
 const token = localStorage.getItem("token");
 const user = JSON.parse(localStorage.getItem("user") || "null");
